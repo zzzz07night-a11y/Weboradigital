@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FluentEdge English Academy</title>
+<meta name="claude:search" content="Demo website concept for FluentEdge English Academy, a fictional English learning academy. Visitors can browse six courses and try a sample enquiry form. Navy, white and electric blue design with classroom illustrations.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--alt:#f0f4ff;--card:#fff;--ink:#0a1440;--mute:#4a5578;--blue:#1f5bff;--navy:#08113a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070c24;--alt:#0c1433;--card:#111b42;--ink:#eef2ff;--mute:#b3bddd}}
+:root[data-theme="dark"]{--bg:#070c24;--alt:#0c1433;--card:#111b42;--ink:#eef2ff;--mute:#b3bddd}
+*,*:before,*:after{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(68px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:10}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(38px,7vw,64px)}h2{font-size:clamp(28px,5vw,40px);margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}
+p{color:var(--mute)}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--navy);color:#fff}
+header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;min-height:66px}
+.logo{font:800 22px Sora,sans-serif}.logo b{color:#6c9bff}
+#menu{display:none;background:none;border:1px solid #ffffff55;color:#fff;border-radius:8px;padding:7px 12px;font:600 14px Inter,sans-serif}
+nav{display:none;width:100%;padding-bottom:12px}nav.open{display:grid}
+#menu{display:block}nav a{padding:9px 0}nav a:hover{color:#6c9bff}
+.hero{background:radial-gradient(circle at 85% 20%,#1f5bff88,transparent 50%),var(--navy);color:#fff;padding:56px 0}
+.hero p{color:#c9d4ff;font-size:18px;margin:18px 0 26px}
+.cols{display:grid;gap:34px;align-items:center}
+svg{width:100%;height:auto;border-radius:24px}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:2px solid var(--blue);border-radius:40px;padding:12px 24px;font:600 15px Inter,sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s;text-align:center}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #1f5bff66}
+.btn.alt{background:none;border-color:#fff;margin-left:8px}
+section{padding:64px 0}.alt-bg{background:var(--alt)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:28px}
+.card{background:var(--card);border-radius:18px;padding:24px;box-shadow:0 10px 30px #0a144018;transition:transform .25s}
+.card:hover{transform:translateY(-6px)}.card i{font-style:normal;font-size:32px}
+.card button{background:none;border:0;color:var(--blue);filter:brightness(1.15);font:600 15px Inter,sans-serif;margin-top:12px;cursor:pointer}
+form{display:grid;gap:14px}label{display:grid;gap:5px;font-weight:600}
+input,select{width:100%;padding:13px;font:16px Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid #8b99c9;border-radius:10px}
+:focus-visible{outline:3px solid #6c9bff;outline-offset:2px}
+footer{background:var(--navy);color:#fff;padding:36px 0;font-size:14px}footer p{color:#b9c6f5;margin-top:8px}
+.js .reveal{opacity:0;transform:translateY(24px);transition:.7s}.js .reveal.in{opacity:1;transform:none}
+@media(min-width:760px){.cols{grid-template-columns:1fr 1fr}#menu{display:none}nav{display:flex;width:auto;gap:24px;padding:0}nav.open{display:flex}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#home">Fluent<b>Edge</b></a>
+<button id="menu" aria-expanded="false">☰ Menu</button>
+<nav><a href="#about">About</a><a href="#courses">Courses</a><a href="#why">Why Us</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero" id="home"><div class="w cols">
+<div><h1>Your Voice. Your Confidence. Your Future.</h1>
+<p>Learn English, improve communication and express yourself confidently.</p>
+<a class="btn" href="#courses">Explore Courses</a><a class="btn alt" href="#contact">Join Us</a></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Illustration of a teacher and students in a classroom">
+<rect width="400" height="300" fill="#e8eeff"/><rect x="40" y="30" width="250" height="130" rx="10" fill="#08113a"/>
+<text x="65" y="80" fill="#fff" font-size="28" font-family="sans-serif">Hello!</text><text x="65" y="118" fill="#6c9bff" font-size="18" font-family="sans-serif">Let’s speak English</text>
+<circle cx="335" cy="105" r="22" fill="#b97a56"/><rect x="310" y="130" width="50" height="90" rx="20" fill="#1f5bff"/>
+<g fill="#08113a"><circle cx="80" cy="200" r="24"/><circle cx="185" cy="200" r="24"/><circle cx="290" cy="212" r="20"/></g>
+<g fill="#1f5bff"><rect x="45" y="225" width="70" height="75" rx="25"/><rect x="150" y="225" width="70" height="75" rx="25"/><rect x="260" y="235" width="60" height="65" rx="22"/></g>
+</svg>
+</div></div>
+
+<section id="about"><div class="w reveal"><h2>About us</h2>
+<p>FluentEdge is a fictional English learning academy focused on practical communication and confidence. Lessons are built around using English in everyday conversations, study and work.</p></div></section>
+
+<section id="courses" class="alt-bg"><div class="w"><h2>Our courses</h2><p>Tap a course to enquire about it.</p><div class="grid" id="list"></div></div></section>
+
+<section id="why"><div class="w"><h2>Why choose us</h2><div class="grid">
+<div class="card reveal"><i>🗣️</i><h3>Practical speaking sessions</h3><p>Practise aloud through conversations and role-play.</p></div>
+<div class="card reveal"><i>🌱</i><h3>Beginner-friendly lessons</h3><p>Start simply and build one step at a time.</p></div>
+<div class="card reveal"><i>🤝</i><h3>Interactive learning</h3><p>Learn with games, pair work and group tasks.</p></div>
+<div class="card reveal"><i>⭐</i><h3>Confidence development</h3><p>Get comfortable sharing your ideas.</p></div>
+</div></div></section>
+
+<section id="experience" class="alt-bg"><div class="w"><h2>Learning experience</h2><div class="grid">
+<div class="card reveal"><svg viewBox="0 0 200 120" aria-hidden="true"><rect width="200" height="120" fill="#08113a"/><rect x="25" y="25" width="90" height="45" rx="14" fill="#fff"/><rect x="85" y="60" width="90" height="40" rx="14" fill="#1f5bff"/></svg><h3>Conversation circles</h3><p>Small-group speaking practice.</p></div>
+<div class="card reveal"><svg viewBox="0 0 200 120" aria-hidden="true"><rect width="200" height="120" fill="#1f5bff"/><path d="M35 30Q70 18 100 35Q130 18 165 30V95Q130 83 100 100Q70 83 35 95Z" fill="#fff"/><path d="M100 35V100" stroke="#08113a" stroke-width="3"/></svg><h3>Reading and vocabulary</h3><p>Meet new words in context.</p></div>
+<div class="card reveal"><svg viewBox="0 0 200 120" aria-hidden="true"><rect width="200" height="120" fill="#dbe5ff"/><circle cx="100" cy="35" r="17" fill="#08113a"/><rect x="78" y="55" width="44" height="40" rx="16" fill="#1f5bff"/><rect x="60" y="82" width="80" height="38" fill="#08113a"/></svg><h3>Stage practice</h3><p>Rehearse short talks with feedback.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="w cols">
+<div><h2>Join us</h2><p>Send a sample enquiry. These contact details are for demonstration only.</p>
+<p style="margin-top:14px"><b>Demo email:</b> hello@fluentedge.example<br><b>Demo phone:</b> +91 00000 00000<br><b>Demo address:</b> Sample Street, Demo City</p></div>
+<form id="form">
+<label>Name<input id="name" autocomplete="name" required></label>
+<label>Email<input type="email" autocomplete="email" required></label>
+<label>Course interest<select id="course" required><option value="">Choose a course</option></select></label>
+<button class="btn">Send enquiry</button><p id="status" role="status"></p>
+</form></div></section>
+</main>
+<footer><div class="w"><span class="logo">Fluent<b>Edge</b></span><p>English Academy · A fictional sample business</p><p><small>Demo website concept created by Webora Studio.</small></p></div></footer>
+<script>
+const $=s=>document.querySelector(s);
+[["💬","Spoken English","Speak more naturally in daily situations."],["✏️","Grammar Mastery","Understand and use grammar with ease."],["📚","Vocabulary Building","Learn useful words and how to use them."],["🎤","Public Speaking","Plan and deliver clear talks."],["👔","Interview Preparation","Practise common questions and answers."],["🌐","Communication Skills","Listen well and express ideas clearly."]].forEach(([i,n,d])=>{
+const c=document.createElement("article");c.className="card reveal";
+c.innerHTML=`<i>${i}</i><h3>${n}</h3><p>${d}</p><button type="button">Enquire →</button>`;
+c.querySelector("button").onclick=()=>{$("#course").value=n;$("#contact").scrollIntoView()};
+$("#list").appendChild(c);$("#course").add(new Option(n,n));
+});
+const nav=$("nav"),menu=$("#menu");
+const toggle=o=>{nav.classList.toggle("open",o);menu.setAttribute("aria-expanded",o)};
+menu.onclick=()=>toggle(!nav.classList.contains("open"));
+nav.onclick=()=>toggle(false);
+$("#form").onsubmit=e=>{e.preventDefault();$("#status").textContent=`Thank you, ${$("#name").value}. This is a demo, so your ${$("#course").value} enquiry was not sent.`};
+if("IntersectionObserver" in window){
+document.documentElement.classList.add("js");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}));
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
